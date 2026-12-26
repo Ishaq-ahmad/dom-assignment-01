@@ -1,0 +1,104 @@
+/* General Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  padding: 40px 20px;
+  transition: background-color 0.3s ease;
+}
+
+/* Main Heading */
+h1 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+/* Task Headings */
+h2 {
+  font-size: 20px;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+/* Horizontal Lines */
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 25px 0;
+}
+
+/* Paragraph */
+p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+/* Buttons */
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* Input Field */
+input {
+  width: 250px;
+  max-width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  margin-right: 8px;
+  margin-bottom: 10px;
+}
+
+input:focus {
+  border-color: #2563eb;
+}
+
+/* Output Paragraph */
+#outputParagraph {
+  margin-top: 15px;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  input {
+    width: 100%;
+    margin-bottom: 12px;
+  }
+}
